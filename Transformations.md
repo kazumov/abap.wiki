@@ -15,7 +15,6 @@ types begin of box,
    color(10) type c,
    width type f,
    height type f,
-   length type f,
 end of box.
 ```
 
