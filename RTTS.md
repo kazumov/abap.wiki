@@ -3,25 +3,25 @@ source: [https://wiki.scn.sap.com/wiki/pages/viewpage.action?pageId=42965](https
 ## Object Model
 
 ```
-CL_ABAP_TYPEDESCR
+ CL_ABAP_TYPEDESCR (abstract)
   |
-  |‑‑CL_ABAP_DATADESCR
+  +‑‑CL_ABAP_DATADESCR (abstract)
   |   |
-  |   |‑‑CL_ABAP_ELEMDESCR
+  |   +‑‑CL_ABAP_ELEMDESCR
   |   |
-  |   |‑‑CL_ABAP_REFDESCR
+  |   +‑‑CL_ABAP_REFDESCR
   |   |
-  |   |‑‑CL_ABAP_COMPLEXDESCR
+  |   +‑‑CL_ABAP_COMPLEXDESCR (abstract)
   |       |
-  |       |‑‑CL_ABAP_STRUCTDESCR
+  |       +‑‑CL_ABAP_STRUCTDESCR
   |       |
-  |       |‑‑CL_ABAP_TABLEDESCR
+  |       +‑‑CL_ABAP_TABLEDESCR
   |
-  |‑‑CL_ABAP_OBJECTDESCR
+  +‑‑CL_ABAP_OBJECTDESCR (abstract)
       |
-      |‑‑CL_ABAP_CLASSDESCR
+      +‑‑CL_ABAP_CLASSDESCR
       |
-      |‑‑CL_ABAP_INTFDESCR
+      +‑‑CL_ABAP_INTFDESCR
 ```
 
 ## RTTI
