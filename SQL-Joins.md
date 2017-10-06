@@ -44,7 +44,8 @@ where b.key is null
 ````
 ````sql
 select *
-from a right join b on a.key = b.key 
+from a 
+right join b on a.key = b.key 
 ````
 ## Right Join except for intersection with A
 ````
