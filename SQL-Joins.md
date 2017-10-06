@@ -8,7 +8,9 @@
               [- result -]
 ````
 ````sql
-select * from a inner join b on a.key = b.key
+select * 
+from a 
+inner join b on a.key = b.key
 ````
 ## Left Join
 ````
@@ -18,7 +20,9 @@ select * from a inner join b on a.key = b.key
 ````
 
 ````sql
-select * from a left join b on a.key = b.key
+select * 
+from a 
+left join b on a.key = b.key
 ````
 ## Left Join except for intersection with B
 ````
@@ -27,7 +31,10 @@ select * from a left join b on a.key = b.key
 [-- result ---]
 ````
 ````sql
-select * 
+select *
+from a
+left join b on a.key = b.key
+where b.key is null 
 ````
 ## Right Join
 ````
@@ -36,7 +43,8 @@ select *
               [-------- result --------]
 ````
 ````sql
-select * 
+select *
+from a right join b on a.key = b.key 
 ````
 ## Right Join except for intersection with A
 ````
@@ -45,7 +53,10 @@ select *
                          [-- result ---]
 ````
 ````sql
-select * 
+select *
+from a
+right join b on a.key = b.key
+where b.key is null 
 ````
 ## Full Join
 ````
@@ -55,6 +66,8 @@ select *
 ````
 ````sql
 select * 
+from a
+full join b on a.key = b.key
 ````
 ## Full Join except for intersection
 ````
@@ -64,4 +77,8 @@ select *
 ````
 ````sql
 select * 
+from a
+full join b on a.key = b.key
+where a.key is null
+or b.key is null
 ````
