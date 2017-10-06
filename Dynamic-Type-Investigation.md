@@ -7,8 +7,8 @@ After the passing into the class method, we should perform some additional actio
 
 ## Data flow
 ````
-stage: main ---> processor ---> worker
-data:  itab --->    <t> --->    ?
+stage:         main           --->  class processor   --->      class worker
+data:  itab type table of rep ---> <t> type any table ---> some_tab type index table
 ````
 ## The solution
 
