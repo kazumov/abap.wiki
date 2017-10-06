@@ -70,7 +70,7 @@ select *
 from a
 full join b on a.key = b.key
 ````
-## Full Join except for intersection
+## Full Join except for intersection (Inner Join)
 ````
 [--------- set a --------]
               [-------- set b ---------]
