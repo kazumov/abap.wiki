@@ -83,3 +83,5 @@ full join b on a.key = b.key
 where a.key is null
 or b.key is null
 ````
+
+Additional source: https://stackoverflow.com/questions/38549/what-is-the-difference-between-inner-join-and-outer-join
