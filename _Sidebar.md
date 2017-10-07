@@ -3,3 +3,4 @@
 ### Links:
 * [Naimesh Patel](http://zevolving.com/author/naimesh-patel/)
 * [ABAP-Keyword Documentation](https://help.sap.com/http.svc/rc/abapdocu_750_index_htm/7.50/en-US/abenabap.htm)
+* [SQLFiddle](http://sqlfiddle.com/)
