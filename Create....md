@@ -2,17 +2,27 @@
 ````
 create ...
    |
-   +-create object ...
+   +- create object ...
    |    |
    |    +- defining class implicitly
    |    |
    |    +- defining class explicitly 
    |    
-   +-create data ...
+   +- create data ...
         |
-        +-
-````
+        +- defining the data type implicitly
+        |  
+        +- defining the data type using predefined ABAP types
+        |
+        +- defining the data type using an existing type 
+        |
+        +- creating data with reference to a type description object
+        |
+        +- creating reference variables
+        |
+        +- creating internal tables
 
+````
 ## Create Object
 ### Defining Class Implicitly
 `create object oref [area_handle] [parameter_list].`
@@ -56,3 +66,4 @@ Shortcut instance operator `new`:
 `new oref.` is equivalent to `create object oref type class.`
 
 ## Create Data
+Main article: https://help.sap.com/doc/abapdocu_750_index_htm/7.50/en-US/abapcreate_data.htm
