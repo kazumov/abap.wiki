@@ -6,4 +6,4 @@
 * [SQLFiddle](http://sqlfiddle.com/)
 * [ASCII Schematic Editor](http://asciiflow.com/)
 ### Shortcuts:
-* [JV_GB01_DIRECT_INPUT]
+* [JV_GB01_DIRECT_INPUT](https://github.com/kazumov/abap/wiki/JV_GB01_DIRECT_INPUT)
