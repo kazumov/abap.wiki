@@ -245,3 +245,7 @@ START-OF-SELECTION.
   ENDLOOP.
 
 ````
+
+Needs to be explored:
+
+https://wiki.scn.sap.com/wiki/display/Snippets/ABAP+Program+to+generate+select-options+dynamically
