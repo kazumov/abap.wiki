@@ -1,4 +1,28 @@
-Text label
+# Events
+
+````abap
+initialization.
+* Triggered only once before the screen is presented to a user for the first time
+* can be used to initialize selection-screen comments, pushbuttons with values.
+
+at selection-screen.
+* Triggered every time a menu option selected, application toolbar pressed, 
+* selection-screen pushbutton pressed, <enter> key pressed.
+
+at selection-screen output.
+* (1) Triggered after initialization;
+* (2) Triggered after at selection-screen event or any of its variant   
+*     like at selection-screen on <field> etc. to present refreshed the screen to a user.
+*     It can be used to change the properties of selection-screen elements. 
+
+at selection-screen on <field>.
+at selection-screen on block <block name>. 
+at selection-screen on radiobutton group <radiobutton group name>.
+at selection-screen on value-request for <field>. 
+at selection-screen on help-request for <field>.
+````
+
+# Text label
 
 ````abap
 " position 
