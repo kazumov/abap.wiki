@@ -24,6 +24,8 @@ at selection-screen on help-request for <field>.
 
 # Text label
 
+https://help.sap.com/doc/abapdocu_750_index_htm/7.50/en-US/abapselection-screen_comment.htm
+
 ````abap
 " position 
 selection-screen comment 1(20) lb01 
