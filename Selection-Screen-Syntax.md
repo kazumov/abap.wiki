@@ -45,3 +45,7 @@ selection-screen comment pos_high (20) text-013
    for field t03 visible length 23 
    modif id g01 for node node id id3.
 ````
+# Tab Strip
+
+https://help.sap.com/doc/abapdocu_750_index_htm/7.50/en-US/abapselection-screen_tabbed.htm
+
