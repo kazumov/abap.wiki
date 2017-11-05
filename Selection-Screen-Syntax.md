@@ -49,3 +49,7 @@ selection-screen comment pos_high (20) text-013
 
 https://help.sap.com/doc/abapdocu_750_index_htm/7.50/en-US/abapselection-screen_tabbed.htm
 
+# Table
+
+http://zevolving.com/2008/10/display-alv-report-output-in-the-same-selection-screen/
+
