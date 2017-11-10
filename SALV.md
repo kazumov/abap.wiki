@@ -24,6 +24,8 @@ report z_savl.
        methods:
           on_user_command for event added_function of cl_salv_events
              importing e_salv_function,
+          on_double_click for event double_click of cl_salv_events_table
+             importing row column.
  endclass.
 ````
 ### The data definition (_cont._)
@@ -54,6 +56,7 @@ start-of-selection.
  gr_events = gr_table->get_event( ).
  create object  event_handler.
  set handler event_handler->on_user_command for gr_events.
+ set handler event_handler->on_double_click for gr_events.
 ````
  ### Set up selections.
 ````abap
@@ -67,6 +70,8 @@ start-of-selection.
  ### Events handler implementation.
 ````abap
 class lcl_handle_events implementation.
+
+* TOOLBAR_BUTTON_CLICK
    method on_user_command.
    * Get the selection rows
       data: lr_selections type ref to cl_salv_selections.
@@ -84,6 +89,15 @@ class lcl_handle_events implementation.
                into message separated by space.
             message i001(00) with 'You pushed the button!' message.
          endcase.
+   endmethod.
+
+* DOUBLE_CLICK
+   method on_double_click.
+      data: message type string.
+      data: row_c(4) type c.
+      row_c = row.
+      concatenate 'Row' row_c 'Column' column into message separated by space.
+      message i001(00) with 'You double-clicked on ' message.
    endmethod.
 endclass.
 ````
