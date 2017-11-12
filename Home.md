@@ -6,5 +6,6 @@
 - function module exit `call customer`
 - "append structure" and "customizing include"
 - BADI
+- class-oriented program structure
 
 -26- 
